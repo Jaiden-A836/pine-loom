@@ -1,0 +1,74 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Pine Loom",
+    "slug": "pine-loom",
+    "genre": "utility",
+    "seed": 518442146,
+    "os_target": "all",
+    "edition": "python-desktop",
+    "language": "python",
+    "components": {
+      "core": {
+        "slot": "core",
+        "id": "dir_organizer",
+        "name": "Directory Organizer",
+        "desc": "Classify files by extension"
+      },
+      "pipeline": {
+        "slot": "pipeline",
+        "id": "report_export",
+        "name": "JSON Report Exporter",
+        "desc": "Emit structured execution summaries"
+      },
+      "style": {
+        "slot": "style",
+        "id": "sharp",
+        "name": "Sharp Panels",
+        "desc": "Square panels and strong type",
+        "extra": {
+          "font": "\"Helvetica Neue\", Arial, sans-serif",
+          "pad": "12px",
+          "radius": "2px",
+          "weight": "700"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "ice_console",
+        "name": "Ice Console",
+        "desc": "Cyan on midnight teal",
+        "extra": {
+          "accent": "#67E8F9",
+          "bg": "#0C1A24",
+          "danger": "#FDA4AF",
+          "text": "#DDF8FC"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": 3,
+      "name_max": 39,
+      "notes_limit": 13,
+      "poll_ticks": 2,
+      "tone_shift": -2
+    },
+    "description": "Pine Loom is a small tool built in Rust for one job: Directory Organizer. Results go through JSON Report Exporter, and nothing on disk changes until you tick the box or pass --apply. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "d92b6e06aca184502c917d7b9f233229dd0346a440852391b258d0ad6ad1c1ec",
+  "files": [
+    "pyproject.toml",
+    "main.py",
+    "pine_loom/__init__.py",
+    "pine_loom/__main__.py",
+    "pine_loom/core.py",
+    "pine_loom/ui.py",
+    "tests/test_core.py",
+    "README.md",
+    ".gitignore",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
